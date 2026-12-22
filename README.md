@@ -1,11 +1,13 @@
 ### Hi, I'm Aditya Yadav
 
+**Portfolio:** [lazypilottt.github.io/adityayadav](https://lazypilottt.github.io/adityayadav/)
+
 Computer Science at **IIT Bhilai**. I build security and systems tooling: a post-quantum cryptography test bench in Rust, a firewall for AI agents, and microVM sandboxes in Go. I also work on applied ML research in adversarial attacks and cross-modal retrieval.
 
 **Looking for:** software engineering roles in systems, security, or ML infrastructure.<br>
 **Currently:** adding cross-library differential fuzzing to [Latticeproof](https://github.com/Lazypilottt/Latticeproof).
 
-[LinkedIn](https://linkedin.com/in/adtitya-yadav-x) · [X](https://x.com/Lazypilottt) · [Email](mailto:adityay@iitbhilai.ac.in)
+[LinkedIn](https://linkedin.com/in/aditya-yadav-x) · [X](https://x.com/Lazypilottt) · [Email](mailto:adityay@iitbhilai.ac.in)
 
 ---
 
